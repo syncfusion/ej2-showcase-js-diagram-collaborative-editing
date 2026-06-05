@@ -1,0 +1,40 @@
+{
+  "name": "@syncfusion/ej2-showcase-js-diagram-collaborative-editing",
+  "version": "1.0.0",
+  "description": "A modern JavaScript project template",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "webpack serve --mode development --devtool eval-source-map --open --hot",
+    "build": "webpack",
+    "dev": "webpack --watch",
+    "ci-publish": "gulp publish-sample"
+  },
+  "dependencies": {
+    "@microsoft/signalr": "^10.0.0",
+    "@syncfusion/ej2-base": "*",
+    "@syncfusion/ej2-buttons": "*",
+    "@syncfusion/ej2-diagrams": "*",
+    "@syncfusion/ej2-lists": "*",
+    "@syncfusion/ej2-popups": "*",
+    "@syncfusion/ej2-dropdowns": "*",
+    "@syncfusion/ej2-inputs": "*",
+    "@syncfusion/ej2-navigations": "*",
+    "@syncfusion/ej2-notifications": "*",
+    "@syncfusion/ej2-splitbuttons": "*",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "devDependencies": {
+    "@syncfusion/ej2-showcase-helper": "*",
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "babel-loader": "^9.1.3",
+    "css-loader": "^6.8.1",
+    "html-webpack-plugin": "^5.6.0",
+    "mini-css-extract-plugin": "^2.7.6",
+    "style-loader": "^4.0.0",
+    "terser-webpack-plugin": "^5.3.9",
+    "webpack": "^5.90.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.2"
+  }
+}
